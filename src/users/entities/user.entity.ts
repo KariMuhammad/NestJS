@@ -6,4 +6,5 @@ export class User {
   password: string;
   email: string;
   courses: number[];
+  imageUrl: string | null;
 }
